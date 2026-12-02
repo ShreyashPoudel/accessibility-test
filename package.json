@@ -1,0 +1,19 @@
+{
+  "name": "playwright-accessibility-testing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright + axe-core accessibility testing suite (all dependencies on D:)",
+  "scripts": {
+    "test": "playwright test",
+    "test:a11y": "playwright test accessibility",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "install:browsers": "playwright install chromium firefox webkit"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.49.0",
+    "axe-core": "^4.10.2"
+  }
+}
