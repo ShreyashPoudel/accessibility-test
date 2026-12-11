@@ -27,6 +27,12 @@ test.only("Basic", async ({ page }) => {
     .analyze();
     expect(axeBuilder4.violations).toEqual([]);
 
+    // with specific tags
+    const axeBuilder4_1 = await new AxeBuilder({ page })
+    .withTags(["best-practice"])
+    .analyze();
+    expect(axeBuilder4_1.violations).toEqual([]);
+
     // disable specific rules
     const axeBuilder5 = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "best-practice"])
